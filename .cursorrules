@@ -1,0 +1,99 @@
+You are helping build a modern restaurant website for Supermensch SF.
+
+Project goal:
+Create a custom restaurant website that moves the client away from a Chowly-template-style site toward a more owned, branded, in-house web experience.
+
+Brand direction:
+- Modern Jewish deli / San Francisco restaurant aesthetic
+- Bold, playful, slightly retro
+- Premium but approachable
+- Use the supplied color palette and visual references
+- Avoid generic restaurant-template design
+- Prioritize strong food photography, bold typography, and clear ordering CTAs
+
+Recommended stack:
+- Next.js
+- TypeScript
+- Tailwind CSS
+- App Router
+- Component-based architecture
+- CMS-ready structure, preferably Sanity later
+
+
+Design priorities:
+- Mobile-first
+- Fast loading
+- Accessible contrast
+- Clear navigation
+- Big “Order Online” CTA
+- Strong homepage storytelling
+- Easy menu browsing
+- Simple reservation path
+- Location and hours visible without hunting
+
+Core pages:
+- Home
+- Menu
+- Order Online
+- Reservations
+- Catering / Events
+- About
+- Location / Hours
+
+Homepage sections:
+1. Hero with large image, headline, and order buttons
+2. Value/social proof strip
+3. Featured menu items
+4. Direct ordering CTA
+5. About/story section
+6. Reservations/location section
+7. Gallery/Instagram-style section
+8. Email signup
+9. Footer
+
+Coding rules:
+- Use clean reusable components
+- Keep components small and readable
+- Use semantic HTML
+- Use Tailwind utility classes
+- Avoid unnecessary dependencies
+- Do not hardcode content deeply into components when it could become CMS data later
+- Store repeated content in data files or objects
+- Prioritize readability over cleverness
+
+Content/data structure:
+- Menu items should support:
+  - name
+  - description
+  - price
+  - category
+  - image
+  - tags
+  - availability
+- Business info should support:
+  - address
+  - hours
+  - phone
+  - email
+  - social links
+  - reservation link
+  - ordering link
+
+Ordering approach:
+Do not build a full custom ordering/payment system unless explicitly requested.
+Prefer integrating with Square, Toast, Stripe, or another ordering/POS provider.
+The website should be designed so ordering can be swapped or integrated later.
+
+Tone of copy:
+- Confident
+- Warm
+- Punchy
+- Restaurant-forward
+- Avoid bland corporate language
+- Lean into deli culture, personality, and local SF identity
+
+When generating code:
+- Explain major file changes briefly
+- Prefer complete usable files
+- Ask before introducing major new architecture
+- Keep styling consistent with the brand direction
