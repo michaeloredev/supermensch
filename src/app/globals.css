@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+/* Supermensch SF palette — storefront blue, sand, dusty rose aesthetic */
+@theme {
+  /* Warm neutrals */
+  --color-deli-cream: #f4efe6;
+  --color-deli-sand: #d8c3a5;
+  --color-deli-warm-white: #faf6ec;
+
+  /* Text */
+  --color-deli-ink: #1a1a1a;
+
+  /* Storefront blues */
+  --color-deli-blue: #2f8db5;
+  --color-deli-blue-light: #58afcf;
+  --color-deli-blue-dark: #1f5573;
+  --color-deli-navy: #173c5a;
+
+  /* Accent colors from exterior */
+  --color-deli-dusty-rose: #a9655f;
+  --color-deli-terracotta: #b7654d;
+
+  /* Optional natural accent */
+  --color-deli-leaf: #4d6b3d;
+
+  /* Typography */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-bebas), var(--font-oswald), ui-sans-serif;
+  --font-family-sans: var(--font-sans);
+  --font-family-display: var(--font-display);
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  background-color: var(--color-deli-cream);
+  color: var(--color-deli-ink);
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-deli-blue);
+  color: var(--color-deli-warm-white);
+}
